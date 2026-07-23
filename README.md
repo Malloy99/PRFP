@@ -51,6 +51,7 @@ pip install -r requirements.txt
 ---
 
 ## 🏋️ Training
+***The code will be released upon the acceptance of the paper.***
 
 ### Key Training Parameters
 
